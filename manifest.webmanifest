@@ -1,0 +1,9 @@
+{
+  "name": "PA'L PUEBLO",
+  "short_name": "PA'L PUEBLO",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#172b3a",
+  "theme_color": "#172b3a",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}

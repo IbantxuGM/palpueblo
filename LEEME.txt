@@ -1,0 +1,15 @@
+PA'L PUEBLO — versión web para Chrome
+
+USO RÁPIDO
+1. Descomprime la carpeta.
+2. Publica su contenido en un alojamiento HTTPS (por ejemplo, GitHub Pages, Netlify o un servidor web propio).
+3. Abre la dirección HTTPS con Chrome en tu Samsung.
+4. Usa «Añadir pueblo» y permite el acceso a la ubicación cuando quieras calcular distancias.
+5. En Chrome puedes usar «Añadir a pantalla de inicio» para abrirla como una app.
+
+IMPORTANTE
+- La geolocalización requiere HTTPS (o localhost). Abrir index.html directamente como archivo puede impedir el acceso al GPS.
+- Los pueblos y fechas se guardan en el almacenamiento local del navegador de ese dispositivo.
+- La temperatura y la búsqueda de poblaciones usan servicios públicos de Open-Meteo y necesitan conexión a Internet.
+- Las distancias son en línea recta, no por carretera.
+- Esta es una aplicación web progresiva sencilla (PWA), no un APK Android.
